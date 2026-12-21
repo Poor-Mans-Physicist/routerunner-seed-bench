@@ -1,0 +1,6 @@
+0 38.034 synth|ore3|3x3|s1|v105608|regen 8408
+1 30.493 synth|cliffs4|3x3|s2|v163726|regen 6849
+2 35.443 synth|rainbow_forest2|3x3|s3|v212537|regen 9267
+3 36.818 synth|mushroom_forest3|3x3|s4|v234425|regen 9886
+4 24.427 synth|bee2|3x3|s5|v011940|regen 4295
+5 24.427 synth|mushroom_forest3|3x3|s6|v011940|regen 4709

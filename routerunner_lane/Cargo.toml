@@ -1,0 +1,28 @@
+[package]
+name = "routerunner_lane"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "routerunner_lane"
+path = "src/lib.rs"
+
+[[bin]]
+name = "pointbench"
+path = "src/pointbench.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+flate2 = "1"
+base64 = "0.22"
+psb_solver = { path = "../psb_solver" }
+
+[features]
+prof = []
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
